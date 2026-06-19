@@ -1,0 +1,21 @@
+# Vivado generated files and folders
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.tmp/
+*.sim/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+ip_upgrade.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.dbvivado_pid*.str
